@@ -1,10 +1,56 @@
 "use client";
 
+import { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
-import PencilSketchHead from "./PencilSketchHead";
 import { Paperclip } from "./ScratchbookDoodles";
+import { useReelTyper } from "@/hooks/useReelTyper";
 
 export default function Contact({ basics }) {
+  const sectionRef = useRef(null);
+  const [inView, setInView] = useState(false);
+
+  const headingText = "CONTACT";
+  const subText =
+    "Open to engineering roles, data analyst positions, and research collaborations.";
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setInView(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setInView(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.15 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  const {
+    phase,
+    typedHeading,
+    typedSub,
+    replay,
+    isTyping,
+    isScrambling,
+    isIdle,
+  } = useReelTyper({
+    heading: headingText,
+    subtitle: subText,
+    headingSpeedMs: 48,
+    subtitleSpeedMs: 18,
+    initialDelayMs: 260,
+    startActive: inView,
+    enableAudioOnUserReplay: true,
+  });
+
   const cards = [
     {
       icon: (
@@ -75,18 +121,69 @@ export default function Contact({ basics }) {
       : []),
   ];
 
+  const modeLabel = isScrambling ? "SCRAMBLE" : isTyping ? "INSERT" : "NORMAL";
+
   return (
-    <section id="contact">
+    <section id="contact" ref={sectionRef}>
       <div className="container contact-wrap">
-        <PencilSketchHead
-          title="CONTACT"
-          doodle="sparkle"
-        />
+        {/* Reel-Matched Contact Heading & Subtitle Stage */}
+        <div className="contact-reel-head">
+          <div className="contact-reel-meta-row">
+            <span className={`reel-mode-pill mode-${modeLabel.toLowerCase()}`}>
+              {modeLabel}
+            </span>
+            <span className="contact-reel-meta-cmd">:channels --direct</span>
+            <button
+              type="button"
+              className="contact-reel-replay-mini"
+              onClick={replay}
+              title="Replay contact typing animation"
+            >
+              ↻ replay
+            </button>
+          </div>
+
+          <div className="reel-overlay-stack contact-head-stack">
+            <h2 className="section-title pencil-title reel-sizer" aria-hidden="true">
+              <span className="reel-comment-slash">{"// "}</span>
+              {headingText}
+            </h2>
+            <h2 className="section-title pencil-title reel-live contact-typed-heading">
+              <span className="reel-comment-slash" aria-hidden="true">
+                {"// "}
+              </span>
+              <span>{typedHeading}</span>
+              {phase === "typing_heading" && (
+                <span className="reel-reticle-caret" aria-hidden="true">
+                  <span className="caret-bar" />
+                </span>
+              )}
+            </h2>
+          </div>
+
+          <div className="reel-overlay-stack contact-sub-stack">
+            <p className="contact-sub reel-sizer" aria-hidden="true">
+              &gt; {subText}
+            </p>
+            <p className="contact-sub contact-typed-sub reel-live">
+              <span className="contact-sub-prefix" aria-hidden="true">
+                &gt;{" "}
+              </span>
+              <span>{typedSub}</span>
+              {phase === "typing_sub" && (
+                <span className="reel-reticle-caret" aria-hidden="true">
+                  <span className="caret-bar" />
+                </span>
+              )}
+              {isIdle && (
+                <span className="reel-idle-caret is-solid-block" aria-hidden="true" />
+              )}
+            </p>
+          </div>
+        </div>
+
         <div>
-          <p className="contact-sub" style={{ marginTop: "-6px" }}>
-            Open to engineering roles, data analyst positions, and research collaborations.
-          </p>
-          <a className="btn yellow" href={`mailto:${basics.email}`} style={{ marginTop: "14px", display: "inline-flex" }}>
+          <a className="btn yellow" href={`mailto:${basics.email}`} style={{ marginTop: "10px", display: "inline-flex" }}>
             SEND EMAIL
           </a>
         </div>
@@ -112,7 +209,16 @@ export default function Contact({ basics }) {
               <Paperclip style={{ right: "12px", top: "-10px", width: "16px", height: "34px" }} />
               <span className="contact-icon">{c.icon}</span>
               <b>{c.label}</b>
-              <span>{c.value}</span>
+              <span>
+                {c.label === "EMAIL" && c.value.includes("@") ? (
+                  <>
+                    {c.value.split("@")[0]}
+                    <wbr />@{c.value.split("@")[1]}
+                  </>
+                ) : (
+                  c.value
+                )}
+              </span>
             </motion.a>
           ))}
         </div>

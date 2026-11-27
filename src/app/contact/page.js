@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Contact from "@/components/Contact";
+import ContactTypingHero from "@/components/ContactTypingHero";
 import RobotCompanion from "@/components/RobotCompanion";
 import Link from "next/link";
 import { getProfile } from "@/utils/data";
@@ -20,21 +21,8 @@ export default async function ContactPage() {
       <Navbar basics={profile.basics} />
 
       <main className="multipage-main-container">
-        {/* Page Stamped Header */}
-        <section className="page-dossier-header-section">
-          <div className="container">
-            <div className="dossier-header-badge-row">
-              <span className="dossier-index-badge">COMMUNICATION</span>
-              <span className="chip dossier-status-chip">
-                OPEN TO OPPORTUNITIES
-              </span>
-            </div>
-            <h1 className="dossier-main-title">GET IN TOUCH</h1>
-            <p className="dossier-sub-text">
-              Available for Data Analyst, Machine Learning, and AI Engineering roles. Reach out directly via email, connect on LinkedIn, or download my verified resume.
-            </p>
-          </div>
-        </section>
+        {/* Interactive Neovim / Reel Typing Contact Stage */}
+        <ContactTypingHero basics={profile.basics} />
 
         {/* 1. Direct Contact Cards & Mail Dispatcher */}
         <section className="multipage-section" id="contact-channels">
