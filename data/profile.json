@@ -770,32 +770,6 @@
   "pinnedProjects": [
     {
       "type": "repo",
-      "repo": "Omni-Mark",
-      "note": "High-fidelity split-pane Markdown reader and live studio featuring authentic GitHub & Claude styling, GFM callout alerts, KaTeX math notation, and real-time Mermaid diagrams.",
-      "demo": "https://omni-mark-zorox.vercel.app/",
-      "tags": [
-        "JavaScript",
-        "Markdown",
-        "GFM",
-        "KaTeX",
-        "Mermaid"
-      ]
-    },
-    {
-      "type": "repo",
-      "repo": "Podcast-Companion",
-      "note": "Turn podcast transcripts or audio into an interactive companion with structured overviews, navigable chapters, source-verified quizzes, and grounded Q&A.",
-      "demo": "https://podcast-companion.onrender.com",
-      "tags": [
-        "Generative AI",
-        "FastAPI",
-        "Speech-to-Text",
-        "RAG",
-        "LLMs"
-      ]
-    },
-    {
-      "type": "repo",
       "repo": "TelecomPulse",
       "note": "End-to-end telecom data lakehouse processing 4.84M Milan mobile observations into 1.44M reconciled PostgreSQL facts using MinIO Bronze, PySpark/Delta Lake 3.3.2, Airflow 5-DAG chaining, Kafka KRaft replay, Metabase, and CI.",
       "tags": [
@@ -833,6 +807,18 @@
     },
     {
       "type": "repo",
+      "repo": "olist-marketplace-intelligence",
+      "note": "Enterprise marketplace operations audit resolving R$ 519k in capital exposure across 99,441 orders with SQLite reconciliation views, Empirical Bayes risk scoring, Pytest CI, and a 5-sheet Excel Command Center.",
+      "tags": [
+        "SQL",
+        "Python",
+        "Excel",
+        "Reconciliation",
+        "Pytest"
+      ]
+    },
+    {
+      "type": "repo",
       "repo": "Data-Analyst-Portfolio",
       "note": "Comprehensive hands-on roadmap and project portfolio for Data Analysts covering Excel, SQL, Python, Power BI, and Tableau with Kaggle datasets.",
       "tags": [
@@ -846,45 +832,15 @@
     },
     {
       "type": "repo",
-      "repo": "Quillframe",
-      "note": "Multi-model creative AI workbench that compares LLM outputs on a brand brief and generates concept slogans, campaigns, and visuals via free-tier APIs.",
+      "repo": "Omni-Mark",
+      "note": "High-fidelity split-pane Markdown reader and live studio featuring authentic GitHub & Claude styling, GFM callout alerts, KaTeX math notation, and real-time Mermaid diagrams.",
+      "demo": "https://omni-mark-zorox.vercel.app/",
       "tags": [
-        "Generative AI",
-        "LLMs",
-        "Multi-Model",
-        "Creative AI"
-      ]
-    },
-    {
-      "type": "repo",
-      "repo": "genforge-studio",
-      "note": "Consolidated suite of generative AI tools running 100% offline with local open-source models (PyTorch, Hugging Face Transformers, Gradio) and zero cloud billing.",
-      "tags": [
-        "PyTorch",
-        "Hugging Face",
-        "Gradio",
-        "Generative AI"
-      ]
-    },
-    {
-      "type": "repo",
-      "repo": "operations-ai-agent",
-      "note": "LangChain / LangGraph powered AI agent that automates multi-step operational workflows end-to-end.",
-      "tags": [
-        "LangChain",
-        "LangGraph",
-        "AI Agents"
-      ]
-    },
-    {
-      "type": "repo",
-      "repo": "QuestQA",
-      "note": "RAG-powered document question-answering web app built with LangChain and watsonx.ai to chat with uploaded PDFs in real time with grounded citations.",
-      "tags": [
-        "RAG",
-        "LangChain",
-        "watsonx.ai",
-        "Vector Search"
+        "JavaScript",
+        "Markdown",
+        "GFM",
+        "KaTeX",
+        "Mermaid"
       ]
     },
     {

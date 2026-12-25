@@ -38,7 +38,7 @@ export default function DataEngineerPage() {
   const profile = getProfile();
 
   return (
-    <div className="notebook-page-frame da-page-frame">
+    <div className="notebook-page-frame da-page-frame de-page-frame">
       <Navbar basics={profile.basics} />
 
       <main className="multipage-main-container">

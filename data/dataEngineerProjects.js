@@ -337,6 +337,7 @@ WHERE NOT EXISTS (
     subtitle:
       "Open-Source Interactive Data Engineering Platform with 150 Lessons, 290 In-Browser Graded Problems, 12 Parquet Datasets & 7 Docker-Verified Labs",
     repoUrl: "https://github.com/moazzem-hossain-majumder/data-engineering-handbook",
+    liveUrl: "https://moazzem-hossain-majumder.github.io/data-engineering-handbook/",
     repoName: "data-engineering-handbook",
     highlightBadge: "Live App • 150 Lessons • 290 Problems • 7 Docker Labs",
     featured: true,

@@ -157,6 +157,54 @@ export default function ConsoleModal({ isOpen, onClose, modalData, basics, profi
               </div>
             )}
 
+            {modalData.modalType === "lakehouse" && (
+              <div className="modal-content-section">
+                <p className="modal-desc">
+                  Production lakehouses, streaming pipelines, and hands-on Data Engineering labs:
+                </p>
+                <div className="modal-chips-grid">
+                  <a href="/data-engineer#flagship" className="modal-item-box clickable">
+                    <b>TelecomPulse Data Lakehouse</b>
+                    <p>4.84M Milan observations → 1.44M PostgreSQL facts via MinIO Bronze, PySpark, Delta Lake 3.3.2, Airflow 5-DAG &amp; Kafka KRaft.</p>
+                  </a>
+                  <a href="/data-engineer#lakehouse" className="modal-item-box clickable">
+                    <b>Dhaka Air Quality Lakehouse</b>
+                    <p>Real OpenAQ v3, ERA5 &amp; World Bank APIs through Delta Lake, SCD Type 2 Postgres DW, Kafka Streaming &amp; BigQuery.</p>
+                  </a>
+                  <a href="/data-engineer#platform" className="modal-item-box clickable">
+                    <b>Data Engineering Handbook &amp; 7 Labs</b>
+                    <p>150 lessons, 290 DuckDB WASM / Pyodide exercises &amp; Docker labs (CDC, dbt, Spark skew, Terraform).</p>
+                  </a>
+                  <a href="/data-engineer" className="modal-item-box clickable">
+                    <b>Open Full Data Engineer Dossier →</b>
+                    <p>Browse all 5 warehouse &amp; lakehouse case studies, SQL snippets, and verified benchmarks.</p>
+                  </a>
+                </div>
+              </div>
+            )}
+
+            {modalData.modalType === "research" && (
+              <div className="modal-content-section">
+                <p className="modal-desc">
+                  Audited benchmarks, empirical studies, and peer-reviewed engineering investigations:
+                </p>
+                <div className="modal-chips-grid">
+                  <a href="https://github.com/moazzem-hossain-majumder/TelecomPulse" target="_blank" rel="noreferrer" className="modal-item-box clickable">
+                    <b>TelecomPulse Reconciliation Study</b>
+                    <p>Freshness-vs-completeness monitoring &amp; zero-loss Kafka crash-before-commit replay verification.</p>
+                  </a>
+                  <a href="/data-analyst#flagship" className="modal-item-box clickable">
+                    <b>Olist Marketplace SLA Audit</b>
+                    <p>Multivariable logistic regression (AUC 0.79) &amp; Empirical Bayes risk scoring across 99,441 orders.</p>
+                  </a>
+                  <a href="https://github.com/moazzem-hossain-majumder/DeepSenseV2V" target="_blank" rel="noreferrer" className="modal-item-box clickable">
+                    <b>DeepSenseV2V Beam Prediction</b>
+                    <p>Multi-task neural network with online conformal risk control cutting probing overhead by 93%.</p>
+                  </a>
+                </div>
+              </div>
+            )}
+
             {modalData.modalType === "contact" && (
               <div className="modal-content-section">
                 <p className="modal-desc">

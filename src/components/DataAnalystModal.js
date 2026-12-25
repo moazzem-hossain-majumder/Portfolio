@@ -45,6 +45,11 @@ export default function DataAnalystModal({ isOpen, onClose, project }) {
               <a href={project.repoUrl} target="_blank" rel="noreferrer" className="da-modal-repo-link">
                 GitHub ↗
               </a>
+              {project.liveUrl && (
+                <a href={project.liveUrl} target="_blank" rel="noreferrer" className="da-modal-repo-link">
+                  Live Site ↗
+                </a>
+              )}
             </div>
             <button className="da-modal-close-btn" onClick={onClose} aria-label="Close case study">
               ✕
@@ -246,6 +251,11 @@ export default function DataAnalystModal({ isOpen, onClose, project }) {
               ))}
             </div>
             <div className="da-footer-buttons">
+              {project.liveUrl && (
+                <a className="btn ghost" href={project.liveUrl} target="_blank" rel="noreferrer">
+                  LIVE SITE ↗
+                </a>
+              )}
               <a className="btn ghost" href={project.repoUrl} target="_blank" rel="noreferrer">
                 VIEW ON GITHUB ↗
               </a>

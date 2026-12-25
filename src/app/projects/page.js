@@ -8,11 +8,12 @@ import RobotCompanion from "@/components/RobotCompanion";
 import Link from "next/link";
 import { getProfile, getRepos, calculateStats } from "@/utils/data";
 import { DATA_ANALYST_PROJECTS } from "@/../data/dataAnalystProjects";
+import { DATA_ENGINEER_PROJECTS } from "@/../data/dataEngineerProjects";
 
 export const metadata = {
   title: "Projects & Capstones",
   description:
-    "Interactive 3D case study deck, Olist marketplace revenue recovery analysis, and 40+ open-source GitHub repositories by Moazzem Hossain.",
+    "Interactive 3D case study deck featuring TelecomPulse, Dhaka Air Quality Lakehouse, Olist marketplace revenue audit, and 40+ open-source GitHub repositories by Moazzem Hossain.",
 };
 
 export const revalidate = 3600;
@@ -23,10 +24,24 @@ export default async function ProjectsPage() {
   const repos = await getRepos(username, profile.collaboratorRepos || []);
   const stats = calculateStats(profile, repos);
 
-  const flagshipProject =
+  const flagshipDEProject =
+    DATA_ENGINEER_PROJECTS.find(
+      (p) => p.id === "flagship-telecompulse-lakehouse"
+    ) || DATA_ENGINEER_PROJECTS[0];
+
+  const flagshipDAProject =
     DATA_ANALYST_PROJECTS.find(
       (p) => p.id === "flagship-olist-marketplace-intelligence"
     ) || DATA_ANALYST_PROJECTS[0];
+
+  // Combine top Data Engineer & Data Analyst capstones for the 3D deck
+  const combinedDeckProjects = [
+    DATA_ENGINEER_PROJECTS[0], // TelecomPulse
+    DATA_ANALYST_PROJECTS[0],  // Olist Marketplace Intelligence
+    DATA_ENGINEER_PROJECTS[1], // Dhaka Air Quality Lakehouse
+    DATA_ENGINEER_PROJECTS[2], // Data Engineering Handbook & Labs
+    DATA_ANALYST_PROJECTS[1],  // Mobile App Market Analysis
+  ].filter(Boolean);
 
   return (
     <div className="notebook-page-frame">
@@ -44,19 +59,22 @@ export default async function ProjectsPage() {
             </div>
             <h1 className="dossier-main-title">PROJECTS &amp; CAPSTONES</h1>
             <p className="dossier-sub-text">
-              Quantitative data engineering, causal machine learning models, and interactive software systems. Inspect full codebases, live deployments, and empirical findings.
+              End-to-end data engineering lakehouses, streaming pipelines, quantitative analytics audits, and interactive software systems. Inspect full codebases, live deployments, and verified metrics.
             </p>
           </div>
         </section>
 
-        {/* 1. Flagship Spotlight Case Study */}
+        {/* 1. Dual Flagship Spotlight (Data Engineer + Data Analyst Toggle) */}
         <section className="multipage-section" id="flagship-spotlight">
-          <FlagshipSpotlightSection project={flagshipProject} />
+          <FlagshipSpotlightSection
+            project={flagshipDEProject}
+            secondaryProject={flagshipDAProject}
+          />
         </section>
 
-        {/* 2. Interactive 3D Case Study Deck */}
+        {/* 2. Interactive 3D Case Study Deck (Combined DE + DA) */}
         <section className="multipage-section" id="case-study-deck">
-          <CardDeckShowcase projects={DATA_ANALYST_PROJECTS} />
+          <CardDeckShowcase projects={combinedDeckProjects} />
         </section>
 
         {/* 3. Tech Stack Ticker */}

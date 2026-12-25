@@ -160,17 +160,24 @@ export default function DataEngineerProjectSection({ projects }) {
                                 </div>
                               ) : (
                                 <div
-                                  className="da-card-thumbnail-placeholder"
+                                  className="da-card-thumbnail-placeholder de-schema-preview"
                                   onClick={() => handleOpenModal(p)}
+                                  role="button"
+                                  tabIndex={0}
+                                  title="Inspect schema & architecture"
                                 >
-                                  <span className="da-placeholder-icon" aria-hidden="true">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                      <ellipse cx="12" cy="5" rx="9" ry="3" />
-                                      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
-                                      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
-                                    </svg>
-                                  </span>
-                                  <span>Database Architecture &amp; Schema</span>
+                                  <div className="de-schema-preview-top">
+                                    <span className="de-schema-dot" />
+                                    <span>3NF SCHEMA // {p.repoName?.toUpperCase() || "SQL"}</span>
+                                  </div>
+                                  <div className="de-schema-tables">
+                                    {(p.architecture?.sheetLayout || []).slice(0, 4).map((t) => (
+                                      <div key={t.sheet} className="de-schema-table-row">
+                                        <code>{t.sheet}</code>
+                                      </div>
+                                    ))}
+                                  </div>
+                                  <span className="de-schema-hint">Click to inspect SQL &amp; triggers →</span>
                                 </div>
                               )}
 
@@ -182,6 +189,17 @@ export default function DataEngineerProjectSection({ projects }) {
                                 >
                                   Case Study →
                                 </button>
+
+                                {p.liveUrl && (
+                                  <a
+                                    href={p.liveUrl}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    className="btn ghost da-gh-btn de-live-btn"
+                                  >
+                                    Live Site ↗
+                                  </a>
+                                )}
 
                                 <a
                                   href={p.repoUrl}

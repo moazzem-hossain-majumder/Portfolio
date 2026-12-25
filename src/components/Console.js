@@ -18,7 +18,7 @@ export default function Console({ displayName, profile, basics, repos, stats }) 
   // Terminal State (housed inside the opened lid)
   const defaultHeader = "> SYSTEM READY";
   const defaultTitle = `Hi, I'm ${displayName || "Moazzem Hossain"}.`;
-  const defaultDesc = "Building intelligent AI models, agents & data systems.";
+  const defaultDesc = "Building reliable data pipelines, lakehouses & analytics systems.";
 
   const [termHeader, setTermHeader] = useState("> INITIALIZING SUMMARY BOX...");
   const [displayedTitle, setDisplayedTitle] = useState("");
@@ -448,7 +448,7 @@ export default function Console({ displayName, profile, basics, repos, stats }) 
                 {/* Sticky Note Callout with Caveat font */}
                 <div className="lid-sticky-callout">
                   <p className="note-handwriting">
-                    &ldquo;Step inside the Summary Box! Discover my curated portfolio, AI research models, live tools &amp; interactive mechanical terminal.&rdquo;
+                    &ldquo;Step inside the Summary Box! Discover my curated portfolio, data engineering lakehouses, live tools &amp; interactive mechanical terminal.&rdquo;
                   </p>
                   <span className="note-action-tag">CLICK OR TAP TO OPEN THE BOX</span>
                 </div>

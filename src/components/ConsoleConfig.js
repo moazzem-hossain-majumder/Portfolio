@@ -121,8 +121,8 @@ export const CONSOLE_KEYS = [
     char: "L",
     sublabel: "RESEARCH",
     title: "Deep Research",
-    tagline: "DeepSenseV2V 60 GHz Beam Prediction & Telecom Churn Literature Audit.",
-    terminalHoverText: "> RETRIEVING DEEP RESEARCH & PAPERS...",
+    tagline: "TelecomPulse Lakehouse, Olist Revenue Audit & DeepSenseV2V research.",
+    terminalHoverText: "> RETRIEVING BENCHMARKS & DEEP RESEARCH...",
     shortcut: "l",
     color: CONSOLE_PALETTE.comicBlack, // Reference: Dark F-row caps
     baseColor: "#0a0a0c",
@@ -145,7 +145,7 @@ export const CONSOLE_KEYS = [
     textColor: CONSOLE_PALETTE.comicBlack,
     accentType: "white",
     sectionId: "projects",
-    modalType: "agents",
+    modalType: "lakehouse",
     staggerIndex: 7,
   },
   {

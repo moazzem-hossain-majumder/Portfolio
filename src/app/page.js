@@ -45,22 +45,21 @@ export default async function Home() {
               </p>
             </div>
 
-            <div className="directory-grid">
-              {/* Directory Card 1: Projects */}
-              <Link href="/projects" className="paper directory-card retro-block-card">
+            {/* Balanced 2-Column Specialized Tracks Row */}
+            <div className="directory-grid directory-grid-tracks">
+              <Link href="/data-engineer" className="paper directory-card retro-block-card directory-card-de">
                 <div className="dir-card-top">
-                  <span className="dir-card-tag">CAPSTONES &amp; 3D DECK</span>
+                  <span className="dir-card-tag dir-tag-de">SPECIALIZED TRACK</span>
                 </div>
-                <h3 className="dir-card-title">Projects &amp; Case Studies</h3>
+                <h3 className="dir-card-title">Data Engineer Track</h3>
                 <p className="dir-card-desc">
-                  Interactive 3D case study deck, Olist marketplace revenue recovery analysis, and 40+ open-source GitHub repositories.
+                  End-to-end medallion lakehouses (TelecomPulse &amp; Dhaka AQ), Airflow 5-DAG orchestration, Kafka KRaft replay, PySpark, Delta Lake, and 7 Docker labs.
                 </p>
                 <div className="dir-card-footer">
-                  <span className="dir-card-link">OPEN PROJECTS ↗</span>
+                  <span className="dir-card-link dir-link-de">VIEW DE TRACK ↗</span>
                 </div>
               </Link>
 
-              {/* Directory Card 2: Data Analyst Track */}
               <Link href="/data-analyst" className="paper directory-card retro-block-card">
                 <div className="dir-card-top">
                   <span className="dir-card-tag">SPECIALIZED TRACK</span>
@@ -73,36 +72,36 @@ export default async function Home() {
                   <span className="dir-card-link">VIEW DATA TRACK ↗</span>
                 </div>
               </Link>
+            </div>
 
-              {/* Directory Card 3: Data Engineer Track */}
-              <Link href="/data-engineer" className="paper directory-card retro-block-card">
+            {/* Balanced 3-Column Supporting Archive Row */}
+            <div className="directory-grid directory-grid-three">
+              <Link href="/projects" className="paper directory-card retro-block-card">
                 <div className="dir-card-top">
-                  <span className="dir-card-tag">SPECIALIZED TRACK</span>
+                  <span className="dir-card-tag">CAPSTONES &amp; 3D DECK</span>
                 </div>
-                <h3 className="dir-card-title">Data Engineer Track</h3>
+                <h3 className="dir-card-title">Projects &amp; Case Studies</h3>
                 <p className="dir-card-desc">
-                  End-to-end medallion lakehouses (TelecomPulse &amp; Dhaka AQ), Airflow 5-DAG orchestration, Kafka KRaft replay, PySpark, Delta Lake, and 7 Docker labs.
+                  Dual DE/DA flagship spotlight, interactive 3D case study deck, and 40+ open-source GitHub repositories.
                 </p>
                 <div className="dir-card-footer">
-                  <span className="dir-card-link">VIEW DE TRACK ↗</span>
+                  <span className="dir-card-link">OPEN PROJECTS ↗</span>
                 </div>
               </Link>
 
-              {/* Directory Card 4: Background & Credentials */}
               <Link href="/background" className="paper directory-card retro-block-card">
                 <div className="dir-card-top">
                   <span className="dir-card-tag">VERIFIED ACTIVITY</span>
                 </div>
                 <h3 className="dir-card-title">Background &amp; Credentials</h3>
                 <p className="dir-card-desc">
-                  Applied ML bio, verified GitHub contribution calendar heatmap, education at BRAC University, and Credly badges.
+                  Data engineering &amp; analytics bio, verified GitHub contribution heatmap, education at BRAC University, and Credly badges.
                 </p>
                 <div className="dir-card-footer">
                   <span className="dir-card-link">INSPECT CREDENTIALS ↗</span>
                 </div>
               </Link>
 
-              {/* Directory Card 4: Contact */}
               <Link href="/contact" className="paper directory-card retro-block-card">
                 <div className="dir-card-top">
                   <span className="dir-card-tag">COMMUNICATION</span>
