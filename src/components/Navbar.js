@@ -11,6 +11,7 @@ const NAV_TABS = [
   { href: "/", label: "OVERVIEW" },
   { href: "/projects", label: "PROJECTS" },
   { href: "/data-analyst", label: "DATA ANALYST" },
+  { href: "/data-engineer", label: "DATA ENGINEER" },
   { href: "/background", label: "BACKGROUND" },
   { href: "/contact", label: "CONTACT" },
 ];

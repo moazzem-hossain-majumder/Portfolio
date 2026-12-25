@@ -92,11 +92,11 @@ export default async function ProjectsPage() {
                 <Link href="/data-analyst" className="btn yellow">
                   DATA ANALYST TRACK →
                 </Link>
+                <Link href="/data-engineer" className="btn secondary">
+                  DATA ENGINEER TRACK →
+                </Link>
                 <Link href="/background" className="btn secondary">
                   BACKGROUND &amp; CERTS →
-                </Link>
-                <Link href="/contact" className="btn secondary">
-                  CONTACT →
                 </Link>
               </div>
             </div>
@@ -115,6 +115,8 @@ export default async function ProjectsPage() {
               <Link href="/projects">Projects</Link>
               <span>•</span>
               <Link href="/data-analyst">Data Analyst</Link>
+              <span>•</span>
+              <Link href="/data-engineer">Data Engineer</Link>
               <span>•</span>
               <Link href="/background">Background</Link>
               <span>•</span>

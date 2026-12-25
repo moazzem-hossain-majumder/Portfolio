@@ -13,7 +13,7 @@ const QWERTY_ROWS = [
 export default function ContactTypingHero({
   basics,
   heading = "GET IN TOUCH",
-  subtitle = "Available for Data Analyst, Machine Learning, and AI Engineering roles. Reach out directly via email, connect on LinkedIn, or download my verified resume.",
+  subtitle = "Available for Data Engineer, Data Analyst, and Analytics Engineering roles. Reach out directly via email, connect on LinkedIn, or download my verified resume.",
 }) {
   const {
     phase,

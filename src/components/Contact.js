@@ -11,7 +11,7 @@ export default function Contact({ basics }) {
 
   const headingText = "CONTACT";
   const subText =
-    "Open to engineering roles, data analyst positions, and research collaborations.";
+    "Open to data engineering roles, data analyst positions, and pipeline architecture collaborations.";
 
   useEffect(() => {
     const el = sectionRef.current;

@@ -74,7 +74,21 @@ export default async function Home() {
                 </div>
               </Link>
 
-              {/* Directory Card 3: Background & Credentials */}
+              {/* Directory Card 3: Data Engineer Track */}
+              <Link href="/data-engineer" className="paper directory-card retro-block-card">
+                <div className="dir-card-top">
+                  <span className="dir-card-tag">SPECIALIZED TRACK</span>
+                </div>
+                <h3 className="dir-card-title">Data Engineer Track</h3>
+                <p className="dir-card-desc">
+                  End-to-end medallion lakehouses (TelecomPulse &amp; Dhaka AQ), Airflow 5-DAG orchestration, Kafka KRaft replay, PySpark, Delta Lake, and 7 Docker labs.
+                </p>
+                <div className="dir-card-footer">
+                  <span className="dir-card-link">VIEW DE TRACK ↗</span>
+                </div>
+              </Link>
+
+              {/* Directory Card 4: Background & Credentials */}
               <Link href="/background" className="paper directory-card retro-block-card">
                 <div className="dir-card-top">
                   <span className="dir-card-tag">VERIFIED ACTIVITY</span>
@@ -115,6 +129,8 @@ export default async function Home() {
               <Link href="/projects">Projects</Link>
               <span>•</span>
               <Link href="/data-analyst">Data Analyst</Link>
+              <span>•</span>
+              <Link href="/data-engineer">Data Engineer</Link>
               <span>•</span>
               <Link href="/background">Background</Link>
               <span>•</span>

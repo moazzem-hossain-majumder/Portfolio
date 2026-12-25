@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Moazzem Hossain",
-    "headline": "Aspiring AI Engineer & Data Analyst | Python | SQL | Machine Learning | Data Analysis | Data Visualization",
+    "headline": "Aspiring Data Engineer & Data Analyst | Python | SQL | PySpark | Kafka | Airflow | Delta Lake",
     "location": "",
     "githubUsername": "moazzem-hossain-majumder",
     "githubUrl": "https://github.com/moazzem-hossain-majumder",
@@ -20,7 +20,7 @@
       "degree": "Bachelor of Science, Computer Science",
       "institution": "BRAC University",
       "period": "Jan 2023 - Jan 2027",
-      "description": "Studying Computer Science with a focus on Artificial Intelligence, Machine Learning, and Data Science."
+      "description": "Studying Computer Science with a focus on Data Engineering, Distributed Systems, and Data Analytics."
     },
     {
       "degree": "Higher Secondary School Certificate, Science",
@@ -727,16 +727,24 @@
       "category": "AI/ML"
     },
     {
-      "name": "LangChain",
-      "category": "AI/ML"
+      "name": "Apache Airflow",
+      "category": "Data Engineering"
     },
     {
-      "name": "LangGraph",
-      "category": "AI/ML"
+      "name": "Apache Kafka",
+      "category": "Data Engineering"
     },
     {
-      "name": "RAG",
-      "category": "AI/ML"
+      "name": "Delta Lake",
+      "category": "Data Engineering"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Data Engineering"
+    },
+    {
+      "name": "Docker",
+      "category": "Data Engineering"
     },
     {
       "name": "Power BI",
@@ -788,13 +796,38 @@
     },
     {
       "type": "repo",
-      "repo": "AI-ENGINEER-ROADMAP",
-      "note": "Project-first journey from zero to production-grade AI engineering. Every single concept is paired with an atomic, runnable, multi-model project.",
+      "repo": "TelecomPulse",
+      "note": "End-to-end telecom data lakehouse processing 4.84M Milan mobile observations into 1.44M reconciled PostgreSQL facts using MinIO Bronze, PySpark/Delta Lake 3.3.2, Airflow 5-DAG chaining, Kafka KRaft replay, Metabase, and CI.",
       "tags": [
-        "AI Engineering",
-        "LLMs",
-        "RAG",
-        "LangChain",
+        "PySpark",
+        "Delta Lake",
+        "Airflow",
+        "Kafka",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "type": "repo",
+      "repo": "dhaka_air_quality_lakehouse",
+      "note": "Real-world Dhaka air quality lakehouse combining OpenAQ v3, ERA5 weather, and World Bank APIs through Bronze/Silver/Gold Delta Lake, Kafka Structured Streaming, Airflow, SCD Type 2 Postgres star schema, GCP BigQuery, and Streamlit.",
+      "tags": [
+        "Delta Lake",
+        "PySpark",
+        "Airflow",
+        "Kafka",
+        "BigQuery"
+      ]
+    },
+    {
+      "type": "repo",
+      "repo": "data-engineering-handbook",
+      "note": "Open-source interactive Data Engineering platform featuring 150 lessons, 290 DuckDB WASM & Pyodide graded problems, 12 real Parquet datasets, and 7 Docker-verified labs (CDC, Kafka, dbt, Spark skew, Terraform).",
+      "demo": "https://moazzem-hossain-majumder.github.io/data-engineering-handbook/",
+      "tags": [
+        "DuckDB",
+        "dbt",
+        "Debezium CDC",
+        "Terraform",
         "Open Source"
       ]
     },

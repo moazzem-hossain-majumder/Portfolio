@@ -16,7 +16,7 @@ const CLICK_PHRASES = [
   "Architecture: SQLite, PostgreSQL & MySQL relational schemas normalized to 3NF.",
   "Flagship: Olist Marketplace Intelligence resolved R$500k+ in revenue leakage.",
   "Testing: Pytest CI test suites asserting financial reconciliations & shrinkage metrics.",
-  "Navigation: Toggle between Data Analyst and Main tracks in the hero or navbar.",
+  "Navigation: Toggle between Data Analyst and Data Engineer tracks in the hero or navbar.",
   "Console: Interactive mechanical sound terminal available below.",
 ];
 
@@ -75,16 +75,16 @@ export default function RobotCompanion() {
       { id: "home", state: "idle", msg: "Telemetry: Engineering dossier loaded." },
       { id: "about", state: "thinking", msg: "Telemetry: Python pipelines, relational SQL & ML models." },
       { id: "education", state: "thinking", msg: "Academic background: B.Sc. in Computer Science & Engineering." },
-      { id: "experience", state: "working", msg: "Engineering history: Machine learning & data analytics." },
+      { id: "experience", state: "working", msg: "Engineering history: Data engineering & data analytics." },
       { id: "flagship", state: "working", msg: "Flagship Capstone: Olist Operations Audit (SQL • Python • Excel)." },
       { id: "excel", state: "working", msg: "Excel Modeling: Financial audits & headcount capacity models." },
       { id: "sql", state: "working", msg: "SQL Warehouse: Star schemas, CTEs, and window analytics." },
       { id: "python", state: "working", msg: "Python Analytics: Logistic regression & churn risk scoring." },
       { id: "powerbi", state: "working", msg: "Power BI: Interactive DAX executive dashboards." },
       { id: "certificates", state: "searching", msg: "Credentials: Verified IBM & DeepLearning.AI accreditations." },
-      { id: "projects", state: "working", msg: "Projects: Production machine learning & data architectures." },
+      { id: "projects", state: "working", msg: "Projects: Production data engineering & analytics architectures." },
       { id: "repositories", state: "searching", msg: "Codebase: Public GitHub repositories & test suites." },
-      { id: "contact", state: "speaking", msg: "Status: Open to data analytics & ML engineering roles." },
+      { id: "contact", state: "speaking", msg: "Status: Open to data engineering & data analytics roles." },
     ];
 
     const observer = new IntersectionObserver(

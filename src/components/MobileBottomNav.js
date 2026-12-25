@@ -74,7 +74,9 @@ export default function MobileBottomNav() {
     <nav className="mobile-bottom-nav" aria-label="Mobile Navigation Bar">
       <div className="mobile-bottom-nav-inner">
         {NAV_ITEMS.map((item) => {
-          const isActive = pathname === item.href;
+          const isActive =
+            pathname === item.href ||
+            (item.href === "/data-analyst" && pathname === "/data-engineer");
           return (
             <Link
               key={item.href}

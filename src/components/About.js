@@ -46,9 +46,10 @@ export default function About({ basics, skills, stats, repos }) {
 
           <div>
             <div className="about-text">
-              Specialized in applied machine learning engineering and data analytics. Focused on writing
-              deterministic Python pipelines, normalized relational database schemas (MySQL, PostgreSQL, SQLite),
-              and reproducible statistical models that isolate causal business drivers.
+              Specialized in data engineering and data analytics. Focused on building end-to-end
+              lakehouse pipelines (Airflow, Kafka, PySpark, Delta Lake), normalized relational and
+              star-schema warehouses (PostgreSQL, MySQL, SQLite), and automated data quality systems
+              that deliver reliable, auditable business insights.
             </div>
 
             {Object.entries(groups).map(([cat, names]) => (

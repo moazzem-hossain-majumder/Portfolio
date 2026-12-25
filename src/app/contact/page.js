@@ -49,6 +49,9 @@ export default async function ContactPage() {
                 <Link href="/data-analyst" className="btn secondary">
                   DATA ANALYST TRACK →
                 </Link>
+                <Link href="/data-engineer" className="btn secondary">
+                  DATA ENGINEER TRACK →
+                </Link>
               </div>
             </div>
           </div>
@@ -66,6 +69,8 @@ export default async function ContactPage() {
               <Link href="/projects">Projects</Link>
               <span>•</span>
               <Link href="/data-analyst">Data Analyst</Link>
+              <span>•</span>
+              <Link href="/data-engineer">Data Engineer</Link>
               <span>•</span>
               <Link href="/background">Background</Link>
               <span>•</span>

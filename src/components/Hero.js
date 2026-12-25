@@ -26,7 +26,7 @@ export default function Hero({ basics, stats }) {
             <span className="hero-name-last">{rest}</span>
           </h1>
           <span className="hero-tag hero-tag-tl" style={{ background: "var(--yellow)" }}>
-            AI Engineer
+            Data Engineer
           </span>
           <span className="hero-tag hero-tag-tr" style={{ background: "var(--green)" }}>
             Data Analyst
@@ -35,13 +35,13 @@ export default function Hero({ basics, stats }) {
             Python &amp; SQL
           </span>
           <span className="hero-tag hero-tag-br" style={{ background: "var(--blue)" }}>
-            Machine Learning
+            Spark &amp; Kafka
           </span>
         </motion.div>
 
         <motion.h2 className="hero-sub" variants={fadeUp} initial="hidden" animate="show" custom={1}>
-          I turn <span className="hl">raw data</span> into{" "}
-          <span className="hl">clear decisions</span> &amp; models into products.
+          I build <span className="hl">reliable pipelines</span> &amp; turn{" "}
+          <span className="hl">raw data</span> into clear decisions.
         </motion.h2>
 
         <motion.p className="hero-desc" variants={fadeUp} initial="hidden" animate="show" custom={2}>
@@ -61,12 +61,12 @@ export default function Hero({ basics, stats }) {
         <motion.div className="hero-platforms-strip" variants={fadeUp} initial="hidden" animate="show" custom={3.5}>
           {[
             "Python 3.12",
-            "MySQL 8.0",
             "PostgreSQL",
-            "Microsoft Excel",
+            "Apache Airflow",
+            "Apache Kafka",
+            "PySpark",
+            "Delta Lake",
             "Power BI & DAX",
-            "PyTorch",
-            "Git & GitHub",
           ].map((tech) => (
             <span key={tech} className="hero-platform-pill">
               <span className="hero-platform-dot" />
@@ -75,7 +75,7 @@ export default function Hero({ basics, stats }) {
           ))}
         </motion.div>
 
-        {/* CAREER TRACK SELECTION OPTION: DATA ANALYST OR AI ENGINEER */}
+        {/* CAREER TRACK SELECTION OPTION: DATA ANALYST OR DATA ENGINEER */}
         <motion.div variants={fadeUp} initial="hidden" animate="show" custom={4} style={{ marginTop: "24px" }}>
           <RoleTrackSwitcher currentTrack="main" />
         </motion.div>

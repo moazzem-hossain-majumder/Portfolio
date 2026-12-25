@@ -83,7 +83,7 @@ export default function ConsoleModal({ isOpen, onClose, modalData, basics, profi
             {modalData.modalType === "projects" && (
               <div className="modal-content-section">
                 <p className="modal-desc">
-                  Curated highlights in Machine Learning, Wireless Beam Prediction, and Data Analytics pipelines.
+                  Curated highlights in Data Engineering lakehouses, streaming pipelines, and Data Analytics architectures.
                 </p>
                 <div className="modal-chips-grid">
                   {(profile?.pinnedProjects || []).slice(0, 4).map((pin) => (
@@ -108,7 +108,7 @@ export default function ConsoleModal({ isOpen, onClose, modalData, basics, profi
                   </div>
                 </div>
                 <p className="modal-desc" style={{ marginTop: "1rem" }}>
-                  Focused on building statistical models, scalable data engineering pipelines, and high-performance software.
+                  Focused on building resilient data engineering pipelines, medallion lakehouses, and high-trust analytics systems.
                 </p>
               </div>
             )}

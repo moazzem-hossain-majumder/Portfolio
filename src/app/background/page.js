@@ -9,7 +9,7 @@ import { getProfile, getRepos, calculateStats } from "@/utils/data";
 export const metadata = {
   title: "Background & Credentials",
   description:
-    "Applied Machine Learning & Data Analytics background, verified GitHub activity calendar, education at BRAC University, and Credly certifications for Moazzem Hossain.",
+    "Data Engineering & Data Analytics background, verified GitHub activity calendar, education at BRAC University, and Credly certifications for Moazzem Hossain.",
 };
 
 export const revalidate = 3600;
@@ -36,7 +36,7 @@ export default async function BackgroundPage() {
             </div>
             <h1 className="dossier-main-title">BACKGROUND &amp; CREDENTIALS</h1>
             <p className="dossier-sub-text">
-              Specialized in applied machine learning engineering and data analytics. Verified GitHub contribution activity, academic CS curriculum at BRAC University, and industry certifications.
+              Specialized in data engineering and data analytics. Verified GitHub contribution activity, academic CS curriculum at BRAC University, and industry certifications.
             </p>
           </div>
         </section>
@@ -131,6 +131,8 @@ export default async function BackgroundPage() {
               <Link href="/projects">Projects</Link>
               <span>•</span>
               <Link href="/data-analyst">Data Analyst</Link>
+              <span>•</span>
+              <Link href="/data-engineer">Data Engineer</Link>
               <span>•</span>
               <Link href="/background">Background</Link>
               <span>•</span>

@@ -115,11 +115,11 @@ export default function DataAnalystPage() {
                 <Link href="/contact" className="btn yellow">
                   CONTACT ME →
                 </Link>
+                <Link href="/data-engineer" className="btn secondary">
+                  DATA ENGINEER TRACK →
+                </Link>
                 <Link href="/projects" className="btn secondary">
                   VIEW ALL PROJECTS →
-                </Link>
-                <Link href="/background" className="btn secondary">
-                  GITHUB ACTIVITY &amp; BIO →
                 </Link>
               </div>
             </div>
@@ -138,6 +138,8 @@ export default function DataAnalystPage() {
               <Link href="/projects">Projects</Link>
               <span>•</span>
               <Link href="/data-analyst">Data Analyst</Link>
+              <span>•</span>
+              <Link href="/data-engineer">Data Engineer</Link>
               <span>•</span>
               <Link href="/background">Background</Link>
               <span>•</span>

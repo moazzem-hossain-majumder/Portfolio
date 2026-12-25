@@ -4710,11 +4710,13 @@ footer p {
   box-shadow: 4px 4px 0 var(--yellow);
 }
 
-.ai-track-card {
-  opacity: 0.9;
+.ai-track-card,
+.de-track-card {
+  opacity: 0.96;
 }
 
-.ai-track-card:hover {
+.ai-track-card:hover,
+.de-track-card:hover {
   opacity: 1;
 }
 
@@ -7098,14 +7100,14 @@ footer p {
 .nav-binder-tabs {
   display: flex;
   align-items: flex-end;
-  gap: 6px;
+  gap: 5px;
   margin-top: 6px;
 }
 
 .binder-tab {
   display: inline-flex;
   align-items: center;
-  padding: 9px 18px;
+  padding: 9px 13px;
   background: var(--paper);
   border: 1.5px solid var(--line);
   border-bottom: none;
@@ -7113,13 +7115,21 @@ footer p {
   color: var(--muted);
   text-decoration: none;
   font-family: var(--font-mono, monospace);
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   position: relative;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   box-shadow: 2px -2px 0 var(--hard-shadow);
   cursor: pointer;
+}
+
+@media (max-width: 1120px) and (min-width: 901px) {
+  .binder-tab {
+    padding: 8px 9px;
+    font-size: 0.66rem;
+    letter-spacing: 0.04em;
+  }
 }
 
 .binder-tab:hover {
